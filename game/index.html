@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Tide &amp; Ember: an original card duel against a Keeper whose next move is always shown. Four currents, combos, sacrifice.">
+<title>Tide &amp; Ember — Duel of Four Currents</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="sea" aria-hidden="true"></div>
+<main id="table">
+  <header id="topbar">
+    <div class="brand"><span class="brand-mark">▲●◆✦</span> TIDE &amp; EMBER</div>
+    <div id="round-banner">ROUND 1 · FIRST TO BREAK THE OTHER</div>
+    <div id="score-banner">★ YOU 0 — 0 KEEPER ★</div>
+  </header>
+
+  <section id="foe-row">
+    <div class="duelist foe-card" id="foe-panel"></div>
+    <div id="foe-hand" aria-label="Keeper hand"></div>
+    <div id="intent-panel" aria-live="polite"></div>
+  </section>
+
+  <section id="arena">
+    <div id="played-zone"></div>
+    <div id="combo-banner"></div>
+    <div id="log-line"></div>
+    <div id="floaters" aria-hidden="true"></div>
+  </section>
+
+  <section id="player-row">
+    <div class="duelist hero-card" id="hero-panel"></div>
+    <div id="hand" aria-label="Your hand"></div>
+    <div id="controls">
+      <button id="end-turn" type="button">END TURN ⏎</button>
+      <button id="mute" type="button">♪ SOUND ON</button>
+      <p class="keys">Click / keys <b>1–5</b> play (max 3 a turn) · <b>Space</b> end<br>Click 🔥 on a card to burn it for +1 energy</p>
+    </div>
+  </section>
+
+  <div id="overlay"></div>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
